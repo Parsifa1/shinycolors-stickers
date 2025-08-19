@@ -1,0 +1,74 @@
+[
+    {
+        "id": "3",
+        "name": "Hazuki 01",
+        "character": "hazuki",
+        "img": "Hazuki/hazuki_01.png",
+        "color": "#6F9D9F",
+        "defaultText": {
+            "text": "呼呼呼",
+            "x": 148,
+            "y": 58,
+            "r": -2,
+            "s": 47
+        }
+    },
+    {
+        "id": "4",
+        "name": "Hazuki 02",
+        "character": "hazuki",
+        "img": "Hazuki/hazuki_02.png",
+        "color": "#6F9D9F",
+        "defaultText": {
+            "text": "呵呵呵♪",
+            "x": 148,
+            "y": 58,
+            "r": -2,
+            "s": 47
+        }
+    },
+    {
+        "id": "5",
+        "name": "Hinana 01",
+        "character": "hinana",
+        "img": "Hinana/hinana_01.png",
+        "color": "#FFC639",
+        "defaultText": {
+            "text": "呀哈",
+            "x": 140,
+            "y": 79,
+            "r": 2,
+            "s": 47
+        }
+    },
+    {
+        "id": "6",
+        "name": "Hinana 02",
+        "character": "hinana",
+        "img": "Hinana/hinana_02.png",
+        "color": "#FFC639",
+        "defaultText": {
+            "text": "呀哈~♡",
+            "x": 148,
+            "y": 58,
+            "r": -2,
+            "s": 47
+        }
+    },
+    {
+        "id": "8",
+        "name": "Hiori 01",
+        "character": "hiori",
+        "img": "Hiori/hiori_01.png",
+        "color": "#144384",
+        "defaultText": {
+            "text": "something",
+            "x": 148,
+            "y": 58,
+            "r": -2,
+            "s": 47
+        }
+    }
+   
+  
+]
