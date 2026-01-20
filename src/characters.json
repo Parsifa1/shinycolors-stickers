@@ -1,332 +1,1361 @@
-[
-    {
-        "id": "1",
-        "name": "hazuki_01",
-        "character": "hazuki",
-        "img": "hazuki_01.png",
-        "fillColor": "#ffffff",
-        "strokeColor": "#4BB558",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "2",
-        "name": "hazuki_02",
-        "character": "hazuki",
-        "img": "hazuki_02.png",
-        "fillColor": "#ffffff",
-        "strokeColor": "#4BB558",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "3",
-        "name": "hinana_01",
-        "character": "hinana",
-        "img": "hinana_01.png",
-        "fillColor": "#ffffff",
-        "strokeColor": "#F45015",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "4",
-        "name": "hinana_02",
-        "character": "hinana",
-        "img": "hinana_02.png",
-        "fillColor": "#ffffff",
-        "strokeColor": "#F45015",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "5",
-        "name": "hiori_01",
-        "character": "hiori",
-        "img": "hiori_01.png",
-        "fillColor": "#368ecb",
-        "strokeColor": "#ffffff",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "6",
-        "name": "Lagrange",
-        "character": "lagrange",
-        "img": "lagrange.png",
-        "fillColor": "#bbd7fa",
-        "strokeColor": "#4c8cdd",
-        "defaultText": {
-            "text": "BRB",
-            "x": 98,
-            "y": 66,
-            "r": -4,
-            "s": 43
-        }
-    },
-    {
-        "id": "7",
-        "name": "Luna",
-        "character": "luna",
-        "img": "luna.png",
-        "fillColor": "#c09edd",
-        "strokeColor": "#7743a3",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "8",
-        "name": "Maya",
-        "character": "maya",
-        "img": "maya.png",
-        "fillColor": "#f1dece",
-        "strokeColor": "#f4cfb7",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "9",
-        "name": "Nami",
-        "character": "nami",
-        "img": "nami.png",
-        "fillColor": "#f9c2cb",
-        "strokeColor": "#f62f51",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "10",
-        "name": "Shirahime",
-        "character": "shirahime",
-        "img": "shirahime.png",
-        "fillColor": "#c3d5ff",
-        "strokeColor": "#657ae7",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "11",
-        "name": "Tairitsu 01",
-        "character": "tairitsu",
-        "img": "tairitsu.png",
-        "fillColor": "#80e8d5",
-        "strokeColor": "#329f8c",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "12",
-        "name": "Vita",
-        "character": "vita",
-        "img": "vita.png",
-        "fillColor": "#f58194",
-        "strokeColor": "#c81c38",
-        "defaultText": {
-            "text": "OK!",
-            "x": 148,
-            "y": 65,
-            "r": -1.5,
-            "s": 42
-        }
-    },
-    {
-        "id": "13",
-        "name": "Hikari 02",
-        "character": "hikari",
-        "img": "hikari2.png",
-        "fillColor": "#ffe7b5",
-        "strokeColor": "#ef7d04",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "14",
-        "name": "Tairitsu 02",
-        "character": "tairitsu",
-        "img": "tairitsu2.png",
-        "fillColor": "#80e8d5",
-        "strokeColor": "#329f8c",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "15",
-        "name": "Kanae",
-        "character": "kanae",
-        "img": "kanae.png",
-        "fillColor": "#fbd0ad",
-        "strokeColor": "#FFB87F",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "16",
-        "name": "Saya",
-        "character": "saya",
-        "img": "saya.png",
-        "fillColor": "#80e8d5",
-        "strokeColor": "#329f8c",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "17",
-        "name": "Tairitsu 03",
-        "character": "tairitsu",
-        "img": "tairitsu3.png",
-        "fillColor": "#80e8d5",
-        "strokeColor": "#329f8c",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "18",
-        "name": "Shirabe",
-        "character": "shirabe",
-        "img": "shirabe.png",
-        "fillColor": "#E5616D",
-        "strokeColor": "#974149",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "19",
-        "name": "Lethe",
-        "character": "lethe",
-        "img": "lethe.png",
-        "fillColor": "#F6D3C2",
-        "strokeColor": "#E3BAA7",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "20",
-        "name": "Insight",
-        "character": "insight",
-        "img": "insight.png",
-        "fillColor": "#C9CBEA",
-        "strokeColor": "#a8a9c3",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "21",
-        "name": "Aichan",
-        "character": "aichan",
-        "img": "aichan.png",
-        "fillColor": "#CDB4E8",
-        "strokeColor": "#a28fb6",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    },
-    {
-        "id": "22",
-        "name": "Nonoka",
-        "character": "nonoka",
-        "img": "nonoka.png",
-        "fillColor": "#eee1af",
-        "strokeColor": "#beb48c",
-        "defaultText": {
-            "text": "something",
-            "x": 148,
-            "y": 58,
-            "r": -2,
-            "s": 42
-        }
-    }
-]
+[{
+  "id": "1",
+  "name": "hazuki_01",
+  "character": "hazuki",
+  "img": "hazuki_01.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#48ab53",
+  "outstrokeColor": "#93d396",
+  "vertical": false,
+  "defaultText": {
+    "text": "呵呵呵",
+    "x": 60,
+    "y": 95,
+    "ls": 2,
+    "r": -2,
+    "s": 56
+  }
+}, {
+  "id": "2",
+  "name": "hazuki_02",
+  "character": "hazuki",
+  "img": "hazuki_02.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#4BB558",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "呼呼呼",
+    "x": 90,
+    "y": 80,
+    "ls": 2,
+    "r": -2,
+    "s": 56
+  }
+}, {
+  "id": "3",
+  "name": "hazuki_03",
+  "character": "hazuki",
+  "img": "hazuki_03.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#4BB558",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "喝个茶先",
+    "x": 210,
+    "y": 60,
+    "ls": 0,
+    "r": -2,
+    "s": 60
+  }
+}, {
+  "id": "25",
+  "name": "mano_01",
+  "character": "mano",
+  "img": "mano_01.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#EF9070",
+  "outstrokeColor": "#865C46",
+  "vertical": false,
+  "defaultText": {
+    "text": "howaa",
+    "x": 58,
+    "y": 88,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "26",
+  "name": "mano_02",
+  "character": "mano",
+  "img": "mano_02.png",
+  "fillColor": "#EF9070",
+  "strokeColor": "#ffffff",
+  "outstrokeColor": "#865C46",
+  "vertical": false,
+  "defaultText": {
+    "text": "哼",
+    "x": 98,
+    "y": 66,
+    "ls": 0,
+    "r": -4,
+    "s": 70
+  }
+}, {
+  "id": "9",
+  "name": "hiori_01",
+  "character": "hiori",
+  "img": "hiori_01.png",
+  "fillColor": "#5ca0d0",
+  "strokeColor": "#ffffff",
+  "outstrokeColor": "#3D3D3D",
+  "vertical": true,
+  "defaultText": {
+    "text": "吃了没",
+    "x": 55,
+    "y": 80,
+    "ls": 5,
+    "r": -2,
+    "s": 72
+  }
+}, {
+  "id": "10",
+  "name": "hiori_02",
+  "character": "hiori",
+  "img": "hiori_02.png",
+  "fillColor": "#368ecb",
+  "strokeColor": "#ffffff",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "我还是消失吧",
+    "x": 30,
+    "y": 40,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "11",
+  "name": "meguru_01",
+  "character": "meguru",
+  "img": "meguru_01.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#B9515B",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "收心立",
+    "x": 220,
+    "y": 58,
+    "ls": 0,
+    "r": -2,
+    "s": 48
+  }
+}, {
+  "id": "12",
+  "name": "meguru_02",
+  "character": "meguru",
+  "img": "meguru_02.png",
+  "fillColor": "#ffc832",
+  "strokeColor": "#ffffff",
+  "outstrokeColor": "#7a5432",
+  "vertical": true,
+  "defaultText": {
+    "text": "收到！",
+    "x": 50,
+    "y": 90,
+    "ls": 0,
+    "r": -2,
+    "s": 70
+  }
+}, {
+  "id": "29",
+  "name": "kogane_01",
+  "character": "kogane",
+  "img": "kogane_01.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#9E8683",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": " 看的羞死了\n给我",
+    "x": 220,
+    "y": 40,
+    "ls": 0,
+    "r": 1,
+    "s": 42
+  }
+}, {
+  "id": "30",
+  "name": "kogane_02",
+  "character": "kogane",
+  "img": "kogane_02.png",
+  "fillColor": "#FD36B3",
+  "strokeColor": "#2D2D2D",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "？？",
+    "x": 120,
+    "y": 130,
+    "ls": 0,
+    "r": 0,
+    "s": 50
+  }
+}, {
+  "id": "4",
+  "name": "mamimi_01",
+  "character": "mamimi",
+  "img": "mamimi_01.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#a338eb",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "摩美何意味",
+    "x": 58,
+    "y": 80,
+    "ls": 0,
+    "r": -2,
+    "s": 45
+  }
+}, {
+  "id": "5",
+  "name": "kiriko_01",
+  "character": "kiriko",
+  "img": "kiriko_01.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#e962a1",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "削...",
+    "x": 50,
+    "y": 70,
+    "ls": -30,
+    "r": -2,
+    "s": 55
+  }
+}, {
+  "id": "7",
+  "name": "sakuya_01",
+  "character": "sakuya",
+  "img": "sakuya_01.png",
+  "fillColor": "#f0d018",
+  "strokeColor": "#ffffff",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "加个好友",
+    "x": 58,
+    "y": 70,
+    "ls": 0,
+    "r": -2,
+    "s": 47
+  }
+}, {
+  "id": "14",
+  "name": "yuika_01",
+  "character": "yuika",
+  "img": "yuika_01.png",
+  "fillColor": "#ffe41b",
+  "strokeColor": "#ffffff",
+  "outstrokeColor": "#e08446",
+  "vertical": true,
+  "defaultText": {
+    "text": "天才？",
+    "x": 55,
+    "y": 110,
+    "ls": 2,
+    "r": -2,
+    "s": 60
+  }
+}, {
+  "id": "16",
+  "name": "amana_01",
+  "character": "amana",
+  "img": "amana_01.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#FF3A7B",
+  "outstrokeColor": "#301818",
+  "vertical": false,
+  "defaultText": {
+    "text": "收时尚小垃圾",
+    "x": 50,
+    "y": 80,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "8",
+  "name": "tenka_01",
+  "character": "tenka",
+  "img": "tenka_01.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#ff623b",
+  "outstrokeColor": "#2a687e",
+  "vertical": true,
+  "defaultText": {
+    "text": "才八点",
+    "x": 220,
+    "y": 72,
+    "ls": 0,
+    "r": -2,
+    "s": 70
+  }
+}, {
+  "id": "21",
+  "name": "chiyuki_01",
+  "character": "chiyuki",
+  "img": "chiyuki_01.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#e94661",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "好甜像我一样",
+    "x": 40,
+    "y": 240,
+    "ls": 0,
+    "r": 0,
+    "s": 42
+  }
+}, {
+  "id": "24",
+  "name": "kaho_01",
+  "character": "kaho",
+  "img": "kaho_01.png",
+  "fillColor": "#d25f63",
+  "strokeColor": "#ffffff",
+  "outstrokeColor": "#4e3838",
+  "vertical": true,
+  "defaultText": {
+    "text": "是大佬",
+    "x": 58,
+    "y": 100,
+    "ls": 5,
+    "r": -2,
+    "s": 60
+  }
+}, {
+  "id": "17",
+  "name": "chiyoko_01",
+  "character": "chiyoko",
+  "img": "chiyoko_01.png",
+  "fillColor": "#FF99CB",
+  "strokeColor": "#ffffff",
+  "outstrokeColor": "#9b4a75",
+  "vertical": false,
+  "defaultText": {
+    "text": "我全都要",
+    "x": 60,
+    "y": 80,
+    "ls": 0,
+    "r": -2,
+    "s": 50
+  }
+}, {
+  "id": "23",
+  "name": "juri_01",
+  "character": "juri",
+  "img": "juri_01.png",
+  "fillColor": "#F8E09D",
+  "strokeColor": "#6E4F45",
+  "outstrokeColor": "#6E4F45",
+  "vertical": true,
+  "defaultText": {
+    "text": "へんたい!",
+    "x": 40,
+    "y": 50,
+    "ls": 5,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "13",
+  "name": "natsuha_01",
+  "character": "natsuha",
+  "img": "natsuha_01.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#E56450",
+  "outstrokeColor": "#6E4240",
+  "vertical": true,
+  "defaultText": {
+    "text": "全体出动！",
+    "x": 38,
+    "y": 58,
+    "ls": 0,
+    "r": -2,
+    "s": 48
+  }
+}, {
+  "id": "28",
+  "name": "rinze_01",
+  "character": "rinze",
+  "img": "rinze_01.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#575E7C",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "跪求",
+    "x": 58,
+    "y": 115,
+    "ls": 0,
+    "r": -2,
+    "s": 70
+  }
+}, {
+  "id": "15",
+  "name": "asahi_01",
+  "character": "asahi",
+  "img": "asahi_01.png",
+  "fillColor": "#FFFFFF",
+  "strokeColor": "#6498ff",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "求此虫冷知识",
+    "x": 30,
+    "y": 40,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "22",
+  "name": "fuyuko_01",
+  "character": "fuyuko",
+  "img": "fuyuko_01.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#FC8ABA",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "好宅哦",
+    "x": 220,
+    "y": 85,
+    "ls": 2,
+    "r": -2,
+    "s": 60
+  }
+}, {
+  "id": "6",
+  "name": "mei_01",
+  "character": "mei",
+  "img": "mei_01.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#ff8800",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "🐵",
+    "x": 230,
+    "y": 80,
+    "ls": 0,
+    "r": -2,
+    "s": 80
+  }
+}, {
+  "id": "33",
+  "name": "hinana_01",
+  "character": "hinana",
+  "img": "hinana_01.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#f39f37",
+  "outstrokeColor": "#e74d00",
+  "vertical": false,
+  "defaultText": {
+    "text": "啊哈",
+    "x": 60,
+    "y": 53,
+    "ls": 0,
+    "r": 1,
+    "s": 55
+  }
+}, {
+  "id": "34",
+  "name": "hinana_02",
+  "character": "hinana",
+  "img": "hinana_02.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#f39f37",
+  "outstrokeColor": "#e74d00",
+  "vertical": false,
+  "defaultText": {
+    "text": "呀哈~",
+    "x": 70,
+    "y": 70,
+    "ls": 0,
+    "r": -2,
+    "s": 60
+  }
+}, {
+  "id": "36",
+  "name": "toru_0",
+  "character": "toru",
+  "img": "asakuratoru-0_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#29b1e3",
+  "outstrokeColor": "#000000",
+  "vertical": false,
+  "defaultText": {
+    "text": "加我粉丝团",
+    "x": 90,
+    "y": 50,
+    "ls": 0,
+    "r": 2,
+    "s": 43
+  }
+}, {
+  "id": "37",
+  "name": "toru_1",
+  "character": "toru",
+  "img": "asakuratoru-1_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#29b1e3",
+  "outstrokeColor": "#000000",
+  "vertical": false,
+  "defaultText": {
+    "text": "请不要这样",
+    "x": 58,
+    "y": 70,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "38",
+  "name": "toru_2",
+  "character": "toru",
+  "img": "asakuratoru-2_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#29b1e3",
+  "outstrokeColor": "#000000",
+  "vertical": false,
+  "defaultText": {
+    "text": "",
+    "x": 58,
+    "y": 58,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "39",
+  "name": "toru_3",
+  "character": "toru",
+  "img": "asakuratoru-3_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#29b1e3",
+  "outstrokeColor": "#000000",
+  "vertical": false,
+  "defaultText": {
+    "text": "才八点",
+    "x": 180,
+    "y": 62,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "40",
+  "name": "toru_4",
+  "character": "toru",
+  "img": "asakuratoru-4_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#29b1e3",
+  "outstrokeColor": "#000000",
+  "vertical": false,
+  "defaultText": {
+    "text": "GOOO",
+    "x": 60,
+    "y": 235,
+    "ls": 0,
+    "r": -0.5,
+    "s": 42
+  }
+}, {
+  "id": "41",
+  "name": "toru_5",
+  "character": "toru",
+  "img": "asakuratoru-5_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#29b1e3",
+  "outstrokeColor": "#000000",
+  "vertical": false,
+  "defaultText": {
+    "text": "已记录",
+    "x": 58,
+    "y": 58,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "42",
+  "name": "toru_6",
+  "character": "toru",
+  "img": "asakuratoru-6_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#29b1e3",
+  "outstrokeColor": "#000000",
+  "vertical": false,
+  "defaultText": {
+    "text": "Yeah",
+    "x": 58,
+    "y": 58,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "43",
+  "name": "toru_7",
+  "character": "toru",
+  "img": "asakuratoru-7_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#29b1e3",
+  "outstrokeColor": "#000000",
+  "vertical": false,
+  "defaultText": {
+    "text": "收工",
+    "x": 40,
+    "y": 235,
+    "ls": 0,
+    "r": -1.5,
+    "s": 50
+  }
+}, {
+  "id": "44",
+  "name": "toru_8",
+  "character": "toru",
+  "img": "asakuratoru-8_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#29b1e3",
+  "outstrokeColor": "#000000",
+  "vertical": false,
+  "defaultText": {
+    "text": "....",
+    "x": 58,
+    "y": 65,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "45",
+  "name": "toru_9",
+  "character": "toru",
+  "img": "asakuratoru-10_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#29b1e3",
+  "outstrokeColor": "#000000",
+  "vertical": false,
+  "defaultText": {
+    "text": "",
+    "x": 58,
+    "y": 58,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "46",
+  "name": "toru_10",
+  "character": "toru",
+  "img": "asakuratoru-11_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#65F4FF",
+  "outstrokeColor": "#D87392",
+  "vertical": true,
+  "defaultText": {
+    "text": "天才",
+    "x": 40,
+    "y": 65,
+    "ls": 0,
+    "r": -2,
+    "s": 60
+  }
+}, {
+  "id": "47",
+  "name": "toru_11",
+  "character": "toru",
+  "img": "asakuratoru-12_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#65F4FF",
+  "outstrokeColor": "#D87392",
+  "vertical": true,
+  "defaultText": {
+    "text": "好似",
+    "x": 240,
+    "y": 65,
+    "ls": 0,
+    "r": -2,
+    "s": 70
+  }
+}, {
+  "id": "48",
+  "name": "toru_12",
+  "character": "toru",
+  "img": "asakuratoru-13_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#65F4FF",
+  "outstrokeColor": "#D87392",
+  "vertical": true,
+  "defaultText": {
+    "text": "谜",
+    "x": 70,
+    "y": 70,
+    "ls": 0,
+    "r": -2,
+    "s": 70
+  }
+}, {
+  "id": "49",
+  "name": "madoka_0",
+  "character": "madoka",
+  "img": "higuchimadoka-0_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#be1e3e",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "没什么擅长的",
+    "x": 25,
+    "y": 75,
+    "ls": 0,
+    "r": 0,
+    "s": 48
+  }
+}, {
+  "id": "50",
+  "name": "madoka_1",
+  "character": "madoka",
+  "img": "higuchimadoka-1_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#be1e3e",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "看弱智",
+    "x": 40,
+    "y": 75,
+    "ls": 0,
+    "r": -2,
+    "s": 48
+  }
+}, {
+  "id": "51",
+  "name": "madoka_2",
+  "character": "madoka",
+  "img": "higuchimadoka-2_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#be1e3e",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "饭撒",
+    "x": 40,
+    "y": 75,
+    "ls": 0,
+    "r": -2,
+    "s": 48
+  }
+}, {
+  "id": "52",
+  "name": "madoka_3",
+  "character": "madoka",
+  "img": "higuchimadoka-3_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#be1e3e",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "惊",
+    "x": 250,
+    "y": 70,
+    "ls": 2,
+    "r": -2,
+    "s": 70
+  }
+}, {
+  "id": "53",
+  "name": "madoka_4",
+  "character": "madoka",
+  "img": "higuchimadoka-4_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#be1e3e",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "",
+    "x": 58,
+    "y": 58,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "54",
+  "name": "madoka_5",
+  "character": "madoka",
+  "img": "higuchimadoka-5_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#be1e3e",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "人言否？",
+    "x": 30,
+    "y": 70,
+    "ls": 5,
+    "r": -1,
+    "s": 50
+  }
+}, {
+  "id": "55",
+  "name": "madoka_6",
+  "character": "madoka",
+  "img": "higuchimadoka-6_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#be1e3e",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "剪刀手",
+    "x": 58,
+    "y": 58,
+    "ls": 0,
+    "r": -1,
+    "s": 50
+  }
+}, {
+  "id": "56",
+  "name": "madoka_7",
+  "character": "madoka",
+  "img": "higuchimadoka-7_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#be1e3e",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "盯",
+    "x": 45,
+    "y": 80,
+    "ls": 2,
+    "r": -2,
+    "s": 70
+  }
+}, {
+  "id": "57",
+  "name": "madoka_8",
+  "character": "madoka",
+  "img": "higuchimadoka-8_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#be1e3e",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "节哀顺变",
+    "x": 38,
+    "y": 80,
+    "ls": 2,
+    "r": -2,
+    "s": 50
+  }
+}, {
+  "id": "58",
+  "name": "madoka_9",
+  "character": "madoka",
+  "img": "higuchimadoka-10_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#be1e3e",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "自闭中",
+    "x": 245,
+    "y": 140,
+    "ls": 2,
+    "r": 0,
+    "s": 50
+  }
+}, {
+  "id": "59",
+  "name": "madoka_10",
+  "character": "madoka",
+  "img": "higuchimadoka-11_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#be1e3e",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "LOVE",
+    "x": 38,
+    "y": 80,
+    "ls": 2,
+    "r": -2,
+    "s": 50
+  }
+}, {
+  "id": "60",
+  "name": "madoka_11",
+  "character": "madoka",
+  "img": "higuchimadoka-12_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#be1e3e",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "姐就是女王",
+    "x": 58,
+    "y": 58,
+    "ls": 0,
+    "r": 0,
+    "s": 45
+  }
+}, {
+  "id": "61",
+  "name": "madoka_12",
+  "character": "madoka",
+  "img": "higuchimadoka-13_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#be1e3e",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "驳回",
+    "x": 45,
+    "y": 100,
+    "ls": 2,
+    "r": -2,
+    "s": 65
+  }
+}, {
+  "id": "62",
+  "name": "hinana_0",
+  "character": "hinana",
+  "img": "ichikawahinana-0_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#e39c4a",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "五根手指",
+    "x": 65,
+    "y": 75,
+    "ls": 0,
+    "r": -1,
+    "s": 55
+  }
+}, {
+  "id": "63",
+  "name": "hinana_1",
+  "character": "hinana",
+  "img": "ichikawahinana-1_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#e39c4a",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "好过分",
+    "x": 35,
+    "y": 145,
+    "ls": 0,
+    "r": -2,
+    "s": 50
+  }
+}, {
+  "id": "64",
+  "name": "hinana_2",
+  "character": "hinana",
+  "img": "ichikawahinana-2_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#e39c4a",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "来支持了",
+    "x": 230,
+    "y": 58,
+    "ls": 4,
+    "r": -2,
+    "s": 55
+  }
+}, {
+  "id": "65",
+  "name": "hinana_3",
+  "character": "hinana",
+  "img": "ichikawahinana-3_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#e39c4a",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "我吃一口",
+    "x": 58,
+    "y": 65,
+    "ls": 0,
+    "r": 0,
+    "s": 55
+  }
+}, {
+  "id": "66",
+  "name": "hinana_4",
+  "character": "hinana",
+  "img": "ichikawahinana-4_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#e39c4a",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "胜利！",
+    "x": 45,
+    "y": 120,
+    "ls": 0,
+    "r": -2,
+    "s": 55
+  }
+}, {
+  "id": "67",
+  "name": "hinana_5",
+  "character": "hinana",
+  "img": "ichikawahinana-5_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#e39c4a",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "早八",
+    "x": 58,
+    "y": 65,
+    "ls": 0,
+    "r": -2,
+    "s": 55
+  }
+}, {
+  "id": "68",
+  "name": "hinana_6",
+  "character": "hinana",
+  "img": "ichikawahinana-6_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#e39c4a",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "是高手",
+    "x": 230,
+    "y": 58,
+    "ls": 0,
+    "r": -2,
+    "s": 55
+  }
+}, {
+  "id": "69",
+  "name": "hinana_7",
+  "character": "hinana",
+  "img": "ichikawahinana-7_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#e39c4a",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "。。。。",
+    "x": 58,
+    "y": 58,
+    "ls": 0,
+    "r": 0,
+    "s": 42
+  }
+}, {
+  "id": "70",
+  "name": "hinana_8",
+  "character": "hinana",
+  "img": "ichikawahinana-8_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#e39c4a",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "咕啊",
+    "x": 60,
+    "y": 80,
+    "ls": 0,
+    "r": -2,
+    "s": 70
+  }
+}, {
+  "id": "71",
+  "name": "hinana_9",
+  "character": "hinana",
+  "img": "ichikawahinana-10_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#e39c4a",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "全场最佳～",
+    "x": 40,
+    "y": 70,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "72",
+  "name": "hinana_10",
+  "character": "hinana",
+  "img": "ichikawahinana-11_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#e39c4a",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "中秋快乐",
+    "x": 58,
+    "y": 65,
+    "ls": 0,
+    "r": -2,
+    "s": 50
+  }
+}, {
+  "id": "73",
+  "name": "hinana_11",
+  "character": "hinana",
+  "img": "ichikawahinana-12_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#e39c4a",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "透前辈～",
+    "x": 58,
+    "y": 58,
+    "ls": 0,
+    "r": -2,
+    "s": 50
+  }
+}, {
+  "id": "74",
+  "name": "hinana_12",
+  "character": "hinana",
+  "img": "ichikawahinana-13_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#e39c4a",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "此女甚萌",
+    "x": 30,
+    "y": 85,
+    "ls": 0,
+    "r": -2,
+    "s": 50
+  }
+}, {
+  "id": "75",
+  "name": "koito_0",
+  "character": "koito",
+  "img": "fukumarukoito-0_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#4C4B6A",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "",
+    "x": 30,
+    "y": 80,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "76",
+  "name": "koito_1",
+  "character": "koito",
+  "img": "fukumarukoito-1_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#4C4B6A",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "在想矢野的事",
+    "x": 260,
+    "y": 40,
+    "ls": 0,
+    "r": 0,
+    "s": 42
+  }
+}, {
+  "id": "77",
+  "name": "koito_2",
+  "character": "koito",
+  "img": "fukumarukoito-2_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#4C4B6A",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "LTP好恶心",
+    "x": 30,
+    "y": 80,
+    "ls": 1,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "78",
+  "name": "koito_3",
+  "character": "koito",
+  "img": "fukumarukoito-3_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#4C4B6A",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "Pya...",
+    "x": 250,
+    "y": 40,
+    "ls": 0,
+    "r": -1,
+    "s": 42
+  }
+}, {
+  "id": "79",
+  "name": "koito_4",
+  "character": "koito",
+  "img": "fukumarukoito-4_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#4C4B6A",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "赢啦赢啦",
+    "x": 70,
+    "y": 250,
+    "ls": 0,
+    "r": 0,
+    "s": 50
+  }
+}, {
+  "id": "80",
+  "name": "koito_5",
+  "character": "koito",
+  "img": "fukumarukoito-5_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#4C4B6A",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "Pya..",
+    "x": 58,
+    "y": 58,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "81",
+  "name": "koito_6",
+  "character": "koito",
+  "img": "fukumarukoito-6_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#4C4B6A",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "二十根手指",
+    "x": 72,
+    "y": 50,
+    "ls": 0,
+    "r": 0,
+    "s": 42
+  }
+}, {
+  "id": "82",
+  "name": "koito_7",
+  "character": "koito",
+  "img": "fukumarukoito-7_1.png",
+  "fillColor": "#D86A85",
+  "strokeColor": "#2D2D2D",
+  "outstrokeColor": "#ffffff",
+  "vertical": false,
+  "defaultText": {
+    "text": "Pya!!",
+    "x": 58,
+    "y": 58,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "83",
+  "name": "koito_8",
+  "character": "koito",
+  "img": "fukumarukoito-8_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#4C4B6A",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "Pya...",
+    "x": 58,
+    "y": 58,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "84",
+  "name": "koito_9",
+  "character": "koito",
+  "img": "fukumarukoito-10_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#4C4B6A",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "死刑",
+    "x": 45,
+    "y": 150,
+    "ls": 10,
+    "r": -2,
+    "s": 70
+  }
+}, {
+  "id": "85",
+  "name": "koito_10",
+  "character": "koito",
+  "img": "fukumarukoito-11_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#4C4B6A",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "轻轻松松啦",
+    "x": 40,
+    "y": 65,
+    "ls": 0,
+    "r": -1,
+    "s": 50
+  }
+}, {
+  "id": "86",
+  "name": "koito_11",
+  "character": "koito",
+  "img": "fukumarukoito-12_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#4C4B6A",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": false,
+  "defaultText": {
+    "text": "",
+    "x": 58,
+    "y": 58,
+    "ls": 0,
+    "r": -2,
+    "s": 42
+  }
+}, {
+  "id": "87",
+  "name": "koito_12",
+  "character": "koito",
+  "img": "fukumarukoito-13_1.png",
+  "fillColor": "#ffffff",
+  "strokeColor": "#4C4B6A",
+  "outstrokeColor": "#2D2D2D",
+  "vertical": true,
+  "defaultText": {
+    "text": "我太难了",
+    "x": 30,
+    "y": 90,
+    "ls": 0,
+    "r": -1,
+    "s": 50
+  }
+}]
